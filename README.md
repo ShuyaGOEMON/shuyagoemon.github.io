@@ -4,7 +4,7 @@ Welcome to the project index page for **ShuyaGOEMON**. This page provides direct
 
 ## Datasets (Zenodo)
 
-### [データセットの正式タイトルをここに入力]
+### LoRa RSSI Fingerprint Dataset for Multi-Floor Indoor Positioning (LoRa-MFIP)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22932994.svg)](https://doi.org/10.5281/zenodo.22932994)
 
 - **Zenodo DOI:** [https://doi.org/10.5281/zenodo.22932994](https://doi.org/10.5281/zenodo.22932994)
